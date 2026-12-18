@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <title>BLACKLINE AUTOMOTIVE | Detailing • Paint Correction • Protection — Gonda, U.P.</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-[#050505] text-white antialiased selection:bg-red-600 selection:text-white">
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-[#050505]/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-3 group">
+        <img src="logo.png" alt="Blackline Automotive Logo"
+             class="h-11 w-11 shrink-0 rounded-full border border-red-600/70 bg-black object-cover red-glow" />
+        <div class="leading-none">
+          <div class="font-display text-xl font-bold tracking-wider sm:text-2xl">
+            <span class="text-white">BLACK</span><span class="text-red-600">LINE</span>
+          </div>
+          <div class="text-[10px] font-semibold uppercase tracking-[0.28em] text-zinc-400">
+            Automotive • Gonda
+          </div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-medium text-zinc-300 md:flex">
+        <a href="#services" class="transition hover:text-red-500">Services</a>
+        <a href="#process" class="transition hover:text-red-500">Process</a>
+        <a href="#packages" class="transition hover:text-red-500">Wash Packages</a>
+        <a href="#car-loan" class="transition hover:text-red-500">Used Car Loan</a>
+        <a href="#garage" class="transition hover:text-red-500">Line-Up</a>
+        <a href="#contact" class="transition hover:text-red-500">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="https://wa.me/919194230021?text=Hi%20Blackline%20Automotive%2C%20I%20want%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer"
+           class="hidden items-center gap-2 rounded-lg bg-red-600 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-red-500 sm:inline-flex red-glow">
+          <i data-lucide="message-circle" class="h-4 w-4"></i>
+          Book WhatsApp
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu"
+                class="inline-flex items-center justify-center rounded-lg border border-white/15 bg-zinc-900 p-2 text-white hover:border-red-500 md:hidden">
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden border-t border-white/10 bg-[#0b0b0e] px-4 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm font-semibold">
+        <a href="#services" class="mobile-nav-link rounded-md px-3 py-2 text-zinc-200 hover:bg-red-600/15 hover:text-red-400">Services</a>
+        <a href="#process" class="mobile-nav-link rounded-md px-3 py-2 text-zinc-200 hover:bg-red-600/15 hover:text-red-400">Studio Process</a>
+        <a href="#packages" class="mobile-nav-link rounded-md px-3 py-2 text-zinc-200 hover:bg-red-600/15 hover:text-red-400">Wash Packages</a>
+        <a href="#car-loan" class="mobile-nav-link rounded-md px-3 py-2 text-zinc-200 hover:bg-red-600/15 hover:text-red-400">Used Car Loan</a>
+        <a href="#garage" class="mobile-nav-link rounded-md px-3 py-2 text-zinc-200 hover:bg-red-600/15 hover:text-red-400">Studio Line-Up</a>
+        <a href="#contact" class="mobile-nav-link rounded-md px-3 py-2 text-zinc-200 hover:bg-red-600/15 hover:text-red-400">Contact & Booking</a>
+      </div>
+    </div>
+  </header>
+
+    <!-- Latest Offer Running Ticker (Right to Left) -->
+    <a href="#packages" id="offerBar" class="offer-marquee-wrapper cursor-pointer" aria-label="Latest Offers">
+      <span class="offer-marquee-badge">
+        <span class="h-1.5 w-1.5 rounded-full bg-white animate-pulse"></span>
+        Latest Offer
+      </span>
+      <div class="offer-marquee-viewport">
+        <div id="offerMarqueeTrack" class="offer-marquee-track">
+          <span class="offer-marquee-item"><span class="offer-marquee-dot"></span>🔥 Latest Offer: Essential Wash @ ₹199</span>
+          <span class="offer-marquee-item"><span class="offer-marquee-dot"></span>Signature Wash @ ₹299</span>
+          <span class="offer-marquee-item"><span class="offer-marquee-dot"></span>Elite Wash @ ₹399 (Best Value)</span>
+          <span class="offer-marquee-item"><span class="offer-marquee-dot"></span>Pick &amp; Drop Care @ ₹449 (within 5 km, Gonda City)</span>
+        </div>
+      </div>
+    </a>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative min-h-[86vh] flex items-center overflow-hidden border-b border-white/10">
+    <img src="hero-studio.png"
+         alt="Blackline Automotive Detailing Studio"
+         class="absolute inset-0 h-full w-full object-cover object-center opacity-75" />
+    <div class="hero-vignette absolute inset-0"></div>
+
+    <div class="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-red-500/40 bg-red-950/50 px-3.5 py-1.5 text-xs font-bold uppercase tracking-widest text-red-400 backdrop-blur-sm">
+          <span class="h-2 w-2 rounded-full bg-red-500 animate-pulse"></span>
+          Near Sunny Toyota, Porterganj, Lucknow Road • Gonda, U.P.
+        </div>
+
+        <h1 class="font-display text-4xl font-bold uppercase leading-[1.03] tracking-tight text-white sm:text-6xl lg:text-7xl">
+          Crafted Beyond <span class="text-red-600">Ordinary.</span><br />
+          Protect Today, <span class="text-red-500">Preserve</span> Tomorrow.
+        </h1>
+
+        <p class="mt-5 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
+          Gonda's dedicated automotive studio for <strong class="text-white">Detailing</strong>, <strong class="text-white">Paint Correction</strong>, <strong class="text-white">Graphene Coating</strong>, <strong class="text-white">Ceramic Coating</strong>, <strong class="text-white">PPF</strong>, <strong class="text-white">Denting &amp; Painting</strong>, <strong class="text-white">Bike Care</strong>, and <strong class="text-white">Used Car Loans</strong>. Because your machine deserves more than just a wash.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3.5">
+          <a href="#booking"
+             class="inline-flex items-center gap-2.5 rounded-lg bg-red-600 px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-red-500 red-glow">
+            <i data-lucide="calendar-check" class="h-4 w-4"></i>
+            Book Your Slot
+          </a>
+          <a href="https://wa.me/919194230021?text=Hi%20Blackline%20Automotive%2C%20I%20would%20like%20to%20enquire%20about%20detailing%20services." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 rounded-lg border border-white/25 bg-black/70 px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-white backdrop-blur-sm transition hover:border-red-500 hover:text-red-400">
+            <i data-lucide="message-circle" class="h-4 w-4 text-red-500"></i>
+            WhatsApp +91 9194230021
+          </a>
+          <a href="https://www.instagram.com/theblacklineautomotive/" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-zinc-900/80 px-5 py-3.5 text-sm font-semibold text-zinc-200 transition hover:border-red-500 hover:text-white">
+            <i data-lucide="instagram" class="h-4 w-4 text-red-500"></i>
+            @theblacklineautomotive
+          </a>
+        </div>
+
+        <!-- Quick Studio Metrics -->
+        <div class="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
+          <div class="rounded-xl border border-white/10 bg-black/75 p-4 backdrop-blur-sm">
+            <div class="font-display text-2xl font-bold text-red-500 sm:text-3xl">11+</div>
+            <div class="mt-0.5 text-xs font-medium uppercase tracking-wider text-zinc-400">Core Services</div>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-black/75 p-4 backdrop-blur-sm">
+            <div class="font-display text-2xl font-bold text-white sm:text-3xl">5 KM</div>
+            <div class="mt-0.5 text-xs font-medium uppercase tracking-wider text-zinc-400">Pick &amp; Drop Gonda</div>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-black/75 p-4 backdrop-blur-sm">
+            <div class="font-display text-2xl font-bold text-red-500 sm:text-3xl">CAR + BIKE</div>
+            <div class="mt-0.5 text-xs font-medium uppercase tracking-wider text-zinc-400">Full Studio Care</div>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-black/75 p-4 backdrop-blur-sm">
+            <div class="font-display text-2xl font-bold text-white sm:text-3xl">FINANCE</div>
+            <div class="mt-0.5 text-xs font-medium uppercase tracking-wider text-zinc-400">Used Car Loan Desk</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Catalog Section -->
+  <section id="services" class="carbon-grid border-b border-white/10 py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-red-500">Complete Studio Capabilities</span>
+          <h2 class="font-display mt-2 text-3xl font-bold uppercase tracking-tight text-white sm:text-5xl">
+            Every Service Under <span class="text-red-600">One Roof</span>
+          </h2>
+          <p class="mt-3 max-w-2xl text-sm text-zinc-400 sm:text-base">
+            From daily snow-foam maintenance to multi-stage paint correction, ceramic protection, bodywork, bike detailing, and used car financing.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div id="serviceFilters" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="service-filter-btn tab-active rounded-lg border border-white/15 px-4 py-2 text-xs font-bold uppercase tracking-wider transition">
+            All Services
+          </button>
+          <button type="button" data-filter="wash" class="service-filter-btn rounded-lg border border-white/15 bg-zinc-900/80 px-4 py-2 text-xs font-bold uppercase tracking-wider text-zinc-300 transition hover:border-red-500">
+            Wash &amp; Detailing
+          </button>
+          <button type="button" data-filter="protection" class="service-filter-btn rounded-lg border border-white/15 bg-zinc-900/80 px-4 py-2 text-xs font-bold uppercase tracking-wider text-zinc-300 transition hover:border-red-500">
+            Ceramic &amp; PPF
+          </button>
+          <button type="button" data-filter="body" class="service-filter-btn rounded-lg border border-white/15 bg-zinc-900/80 px-4 py-2 text-xs font-bold uppercase tracking-wider text-zinc-300 transition hover:border-red-500">
+            Body, Bike &amp; More
+          </button>
+        </div>
+      </div>
+
+      <!-- Services Grid (populated by JS) -->
+      <div id="servicesGrid" class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </div>
+  </section>
+
+  <!-- 3-Step Studio Craftsmanship Section -->
+  <section id="process" class="border-b border-white/10 bg-[#08080b] py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-red-500">The Blackline Standard</span>
+        <h2 class="font-display mt-2 text-3xl font-bold uppercase text-white sm:text-5xl">
+          Inspect. <span class="text-red-600">Correct.</span> Refine.
+        </h2>
+        <p class="mx-auto mt-3 max-w-2xl text-sm text-zinc-400 sm:text-base">
+          Your car deserves more than a quick bucket wash. Every vehicle goes through our structured studio protocol to turn <span class="text-zinc-200 font-semibold">Dirty &amp; Damaged</span> into <span class="text-red-500 font-semibold">Deep Black</span>.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 lg:grid-cols-3">
+        <!-- Card 1: Snow Foam -->
+        <div class="group overflow-hidden rounded-2xl border border-white/10 bg-[#0c0c0f] transition red-border-glow">
+          <div class="relative aspect-[4/3] overflow-hidden">
+            <img src="snow-foam.png"
+                 alt="Premium Snow Foam Wash Bay"
+                 class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+            <div class="absolute top-3 left-3 rounded-md bg-red-600 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-white">
+              01 • Decontaminate
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-2xl font-bold uppercase text-white">Thick Snow Foam &amp; Deep Clean</h3>
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+              pH-neutral ultra-thick snow foam lifts road grime safely without micro-marring, paired with alloy wheel, engine bay, and deep cabin vacuuming.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2: Paint Correction -->
+        <div class="group overflow-hidden rounded-2xl border border-white/10 bg-[#0c0c0f] transition red-border-glow">
+          <div class="relative aspect-[4/3] overflow-hidden">
+            <img src="paint-correction.png"
+                 alt="Multi-stage Paint Correction Polishing"
+                 class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+            <div class="absolute top-3 left-3 rounded-md bg-red-600 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-white">
+              02 • Paint Correction
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-2xl font-bold uppercase text-white">Inspect, Correct &amp; Refine</h3>
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+              Precision machine compounding and rubbing polish eliminate swirl marks, oxidation, and light scratches to restore factory-fresh clarity.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3: Ceramic & PPF -->
+        <div class="group overflow-hidden rounded-2xl border border-white/10 bg-[#0c0c0f] transition red-border-glow">
+          <div class="relative aspect-[4/3] overflow-hidden">
+            <img src="ceramic-coating.png"
+                 alt="Hydrophobic Ceramic Coating Protection"
+                 class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+            <div class="absolute top-3 left-3 rounded-md bg-red-600 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-white">
+              03 • Armor &amp; Gloss
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display text-2xl font-bold uppercase text-white">Ceramic Coating &amp; PPF</h3>
+            <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+              Lock in extreme hydrophobic water beading, UV defense, and rock-chip resistance with studio-grade Ceramic Coating, Ceramic Wax, and PPF.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Protection Comparison: Graphene vs Ceramic vs PPF (from Official Instagram Guides) -->
+  <section id="protection-compare" class="border-b border-white/10 bg-[#050507] py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <span class="text-xs font-bold uppercase tracking-[0.25em] text-red-500">How It Protects &amp; Preserves</span>
+        <h2 class="font-display mt-2 text-3xl font-bold uppercase text-white sm:text-5xl">
+          Graphene vs <span class="text-red-600">Ceramic</span> vs PPF
+        </h2>
+        <p class="mx-auto mt-3 max-w-2xl text-sm text-zinc-400 sm:text-base">
+          Choose the right paint armor for your car based on gloss, heat defense, and physical impact protection.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 lg:grid-cols-3">
+        <!-- PPF -->
+        <div class="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#0c0c0f] p-6 transition red-border-glow">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-red-600/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-red-400">Physical Film</span>
+              <i data-lucide="layers" class="h-5 w-5 text-red-500"></i>
+            </div>
+            <h3 class="font-display mt-4 text-2xl font-bold uppercase text-white">Paint Protection Film (PPF)</h3>
+            <p class="mt-2 text-xs leading-relaxed text-zinc-400">
+              Thick, transparent protective film that shields your vehicle's paint from stone chips, scratches, road debris, and UV rays while keeping a flawless showroom finish.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-zinc-200">
+              <li class="flex items-center gap-2.5"><i data-lucide="refresh-cw" class="h-4 w-4 shrink-0 text-red-500"></i> Self-Healing Technology</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="shield" class="h-4 w-4 shrink-0 text-red-500"></i> Stone Chip &amp; Scratch Resistance</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="sun" class="h-4 w-4 shrink-0 text-red-500"></i> UV &amp; Yellowing Protection</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="trending-up" class="h-4 w-4 shrink-0 text-red-500"></i> Preserves Resale Value</li>
+            </ul>
+          </div>
+          <button type="button" data-book-service="Paint Protection Film (PPF)"
+                  class="book-service-btn mt-6 w-full rounded-xl border border-white/15 bg-zinc-900 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:border-red-500">
+            Get PPF Quote
+          </button>
+        </div>
+
+        <!-- Graphene Coating (Highlighted) -->
+        <div class="flex flex-col justify-between rounded-2xl border border-red-600 bg-gradient-to-b from-red-950/35 to-[#0c0c0f] p-6 transition red-border-glow red-glow">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-red-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white">10H Next-Gen</span>
+              <i data-lucide="hexagon" class="h-5 w-5 text-red-400"></i>
+            </div>
+            <h3 class="font-display mt-4 text-2xl font-bold uppercase text-white">Graphene Coating</h3>
+            <p class="mt-2 text-xs leading-relaxed text-zinc-300">
+              Next-generation paint protection with superior strength, extreme heat dissipation, and an ultra-slick finish — shielding your vehicle from water spots, UV rays, and harsh elements.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-white">
+              <li class="flex items-center gap-2.5"><i data-lucide="sparkles" class="h-4 w-4 shrink-0 text-red-400"></i> Deep Mirror Gloss</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="droplet-off" class="h-4 w-4 shrink-0 text-red-400"></i> Anti-Water Spotting</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="flame" class="h-4 w-4 shrink-0 text-red-400"></i> Extreme Heat &amp; UV Shield</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="shield-check" class="h-4 w-4 shrink-0 text-red-400"></i> Superior Scratch Resistance</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="award" class="h-4 w-4 shrink-0 text-red-400"></i> 10H Protection</li>
+            </ul>
+          </div>
+          <button type="button" data-book-service="Graphene Coating (10H)"
+                  class="book-service-btn mt-6 w-full rounded-xl bg-red-600 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-red-500">
+            Book Graphene Coating
+          </button>
+        </div>
+
+        <!-- Ceramic Coating -->
+        <div class="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#0c0c0f] p-6 transition red-border-glow">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-red-600/15 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-red-400">Hydrophobic</span>
+              <i data-lucide="shield-check" class="h-5 w-5 text-red-500"></i>
+            </div>
+            <h3 class="font-display mt-4 text-2xl font-bold uppercase text-white">Ceramic Coating</h3>
+            <p class="mt-2 text-xs leading-relaxed text-zinc-400">
+              The perfect blend of hardness and flexibility, ensuring exceptional scratch resistance and super hydrophobic properties against everyday environmental damage.
+            </p>
+            <ul class="mt-5 space-y-2.5 text-sm text-zinc-200">
+              <li class="flex items-center gap-2.5"><i data-lucide="sparkles" class="h-4 w-4 shrink-0 text-red-500"></i> Enhanced Gloss &amp; Shine</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="droplets" class="h-4 w-4 shrink-0 text-red-500"></i> Hydrophobic Properties</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="sun-dim" class="h-4 w-4 shrink-0 text-red-500"></i> Protection from Fading &amp; Oxidation</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="shield" class="h-4 w-4 shrink-0 text-red-500"></i> Protection Against Grime &amp; Fallout</li>
+            </ul>
+          </div>
+          <button type="button" data-book-service="Ceramic Coating"
+                  class="book-service-btn mt-6 w-full rounded-xl border border-white/15 bg-zinc-900 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:border-red-500">
+            Get Ceramic Quote
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wash Packages Section -->
+  <section id="packages" class="carbon-grid border-b border-white/10 py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-red-500">Transparent Studio Tiers</span>
+          <h2 class="font-display mt-2 text-3xl font-bold uppercase text-white sm:text-5xl">
+            Wash &amp; Care <span class="text-red-600">Packages</span>
+          </h2>
+          <p class="mt-2 max-w-2xl text-sm text-zinc-400 sm:text-base">
+            Pick a studio wash tier or doorstep Pick &amp; Drop package. Click any plan to pre-fill your WhatsApp booking.
+          </p>
+        </div>
+        <div class="rounded-lg border border-red-500/30 bg-red-950/30 px-4 py-2 text-xs font-semibold text-red-300">
+          * Promotional offer tiers featured on @theblacklineautomotive (confirm vehicle size on WhatsApp)
+        </div>
+      </div>
+
+      <div id="packagesGrid" class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
+    </div>
+  </section>
+
+  <!-- Used Car Loan & Finance Desk -->
+  <section id="car-loan" class="border-b border-white/10 bg-[#08080b] py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl border border-red-600/35 bg-gradient-to-br from-[#12080a] via-[#0c0c10] to-[#070709] p-6 sm:p-10 lg:p-12">
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
+          <div class="lg:col-span-5">
+            <span class="inline-flex items-center gap-2 rounded-full border border-red-500/40 bg-red-600/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-red-400">
+              <i data-lucide="landmark" class="h-3.5 w-3.5"></i>
+              Blackline Finance Desk
+            </span>
+            <h2 class="font-display mt-4 text-3xl font-bold uppercase text-white sm:text-5xl">
+              Used Car <span class="text-red-600">Loan</span> Assistance
+            </h2>
+            <p class="mt-4 text-sm leading-relaxed text-zinc-300 sm:text-base">
+              Looking to buy a pre-owned car or unlock funds against your existing vehicle? We handle end-to-end documentation and valuation support.
+            </p>
+
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <div class="rounded-xl border border-white/10 bg-black/60 p-3.5">
+                <div class="text-xs font-bold uppercase tracking-wider text-red-500">Purchase</div>
+                <div class="mt-1 text-xs text-zinc-400">Buy any verified pre-owned car</div>
+              </div>
+              <div class="rounded-xl border border-white/10 bg-black/60 p-3.5">
+                <div class="text-xs font-bold uppercase tracking-wider text-red-500">Refinance</div>
+                <div class="mt-1 text-xs text-zinc-400">Unlock liquidity on your car</div>
+              </div>
+              <div class="rounded-xl border border-white/10 bg-black/60 p-3.5">
+                <div class="text-xs font-bold uppercase tracking-wider text-red-500">Balance Transfer</div>
+                <div class="mt-1 text-xs text-zinc-400">Shift existing loan smoothly</div>
+              </div>
+              <div class="rounded-xl border border-white/10 bg-black/60 p-3.5">
+                <div class="text-xs font-bold uppercase tracking-wider text-red-500">Top-Up</div>
+                <div class="mt-1 text-xs text-zinc-400">Extra funding on active loans</div>
+              </div>
+            </div>
+
+            <button type="button" id="loanWhatsappBtn"
+                    class="mt-7 inline-flex w-full items-center justify-center gap-2.5 rounded-xl bg-red-600 px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-red-500 sm:w-auto red-glow">
+              <i data-lucide="message-circle" class="h-4 w-4"></i>
+              Apply / Enquire on WhatsApp
+            </button>
+          </div>
+
+          <!-- Interactive Loan Eligibility & Docs Tabs -->
+          <div class="lg:col-span-7">
+            <div class="rounded-2xl border border-white/10 bg-black/75 p-5 sm:p-7">
+              <div class="flex flex-wrap gap-2 border-b border-white/10 pb-4">
+                <button type="button" data-loan-tab="eligibility" class="loan-tab-btn tab-active rounded-lg border border-white/15 px-4 py-2 text-xs font-bold uppercase tracking-wider transition">
+                  Who Can Apply
+                </button>
+                <button type="button" data-loan-tab="documents" class="loan-tab-btn rounded-lg border border-white/15 bg-zinc-900 px-4 py-2 text-xs font-bold uppercase tracking-wider text-zinc-300 transition hover:border-red-500">
+                  Documents Required
+                </button>
+              </div>
+
+              <div id="loanTabContent" class="mt-5"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studio Line-Up / Vehicles Serviced -->
+  <section id="garage" class="carbon-grid border-b border-white/10 py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.25em] text-red-500">Proven On The Floor</span>
+          <h2 class="font-display mt-2 text-3xl font-bold uppercase text-white sm:text-5xl">
+            Studio <span class="text-red-600">Line-Up</span>
+          </h2>
+          <p class="mt-2 text-sm text-zinc-400 sm:text-base">
+            SUVs, sedans, hatchbacks, and motorcycles trusted with the Blackline touch in Gonda.
+          </p>
+        </div>
+        <a href="https://www.instagram.com/theblacklineautomotive/" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-bold text-red-500 hover:text-red-400">
+          See Latest Reels on Instagram <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+        </a>
+      </div>
+
+      <div id="lineupGrid" class="mt-10 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4"></div>
+    </div>
+  </section>
+
+  <!-- Booking & Contact Hub -->
+  <section id="contact" class="bg-[#060608] py-16 sm:py-24">
+    <div id="booking" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-12">
+        <!-- Left: Contact Cards & Map Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-red-500">Visit Or Message Us</span>
+            <h2 class="font-display mt-2 text-3xl font-bold uppercase text-white sm:text-5xl">
+              Get In <span class="text-red-600">Touch</span>
+            </h2>
+            <p class="mt-3 text-sm text-zinc-400 sm:text-base">
+              Book your detailing slot, request 5 km Pick &amp; Drop in Gonda, or ask for Ceramic / PPF / Used Car Loan quotes directly.
+            </p>
+          </div>
+
+          <div class="space-y-3.5">
+            <!-- WhatsApp -->
+            <a href="https://wa.me/919194230021?text=Hi%20Blackline%20Automotive%2C%20I%20want%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-between rounded-2xl border border-white/10 bg-[#0c0c0f] p-4 transition red-border-glow">
+              <div class="flex items-center gap-4">
+                <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-red-600/15 text-red-500">
+                  <i data-lucide="message-circle" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-zinc-400">WhatsApp Booking</div>
+                  <div class="text-base font-bold text-white">+91 9194230021</div>
+                </div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-5 w-5 text-red-500"></i>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/theblacklineautomotive/" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-between rounded-2xl border border-white/10 bg-[#0c0c0f] p-4 transition red-border-glow">
+              <div class="flex items-center gap-4">
+                <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-red-600/15 text-red-500">
+                  <i data-lucide="instagram" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-zinc-400">Instagram</div>
+                  <div class="text-base font-bold text-white">@theblacklineautomotive</div>
+                </div>
+              </div>
+              <i data-lucide="arrow-up-right" class="h-5 w-5 text-red-500"></i>
+            </a>
+
+            <!-- Direct Call -->
+            <a href="tel:+919194230021"
+               class="flex items-center justify-between rounded-2xl border border-white/10 bg-[#0c0c0f] p-4 transition red-border-glow">
+              <div class="flex items-center gap-4">
+                <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-red-600/15 text-red-500">
+                  <i data-lucide="phone-call" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-zinc-400">Call Studio</div>
+                  <div class="text-base font-bold text-white">+91 9194230021</div>
+                </div>
+              </div>
+              <i data-lucide="chevron-right" class="h-5 w-5 text-zinc-500"></i>
+            </a>
+
+            <!-- Location / Google Maps -->
+            <a href="https://maps.app.goo.gl/QPrDVvkoX6K3rKPw9?g_st=ac" target="_blank" rel="noopener noreferrer"
+               class="flex items-center justify-between rounded-2xl border border-white/10 bg-[#0c0c0f] p-4 transition red-border-glow">
+              <div class="flex items-center gap-4">
+                <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-red-600/15 text-red-500">
+                  <i data-lucide="map-pin" class="h-6 w-6"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-zinc-400">Studio Location</div>
+                  <div class="text-sm font-semibold text-white">Near Sunny Toyota, Porterganj, Lucknow Road, Gonda, U.P. - 271001</div>
+                </div>
+              </div>
+              <i data-lucide="external-link" class="h-5 w-5 shrink-0 text-red-500"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Interactive WhatsApp Booking Builder -->
+        <div class="lg:col-span-7">
+          <form id="bookingForm" class="rounded-3xl border border-white/10 bg-[#0c0c0f] p-6 sm:p-8">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <div>
+                <h3 class="font-display text-2xl font-bold uppercase text-white">Instant WhatsApp Booking</h3>
+                <p class="text-xs text-zinc-400">Fill your vehicle details — sends a ready message directly to +91 9194230021</p>
+              </div>
+              <span class="rounded-md bg-red-600/20 px-2.5 py-1 text-[11px] font-bold uppercase text-red-400">Fast Reply</span>
+            </div>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="custName" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">Your Name *</label>
+                <input id="custName" type="text" required placeholder="e.g. Enter Your Name"
+                       class="w-full rounded-xl border border-white/15 bg-black px-4 py-3 text-sm text-white placeholder-zinc-500 focus:border-red-500 focus:outline-none" />
+              </div>
+              <div>
+                <label for="custPhone" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">Mobile / WhatsApp *</label>
+                <input id="custPhone" type="tel" required placeholder="e.g. +91 XXXXX XXXXX"
+                       class="w-full rounded-xl border border-white/15 bg-black px-4 py-3 text-sm text-white placeholder-zinc-500 focus:border-red-500 focus:outline-none" />
+              </div>
+              <div>
+                <label for="vehicleModel" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">Car / Bike Model *</label>
+                <input id="vehicleModel" type="text" required placeholder="e.g. Toyota Fortuner / Royal Enfield"
+                       class="w-full rounded-xl border border-white/15 bg-black px-4 py-3 text-sm text-white placeholder-zinc-500 focus:border-red-500 focus:outline-none" />
+              </div>
+              <div>
+                <label for="serviceSelect" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">Select Service / Package *</label>
+                <select id="serviceSelect"
+                        class="w-full rounded-xl border border-white/15 bg-black px-4 py-3 text-sm text-white focus:border-red-500 focus:outline-none">
+                  <option value="Premium Snow Foam Wash">Premium Snow Foam Wash</option>
+                  <option value="Full Detailed Elite Wash">Full Detailed Elite Wash</option>
+                  <option value="Graphene Coating (10H)">Graphene Coating (10H)</option>
+                  <option value="Ceramic Coating">Ceramic Coating</option>
+                  <option value="Paint Protection Film (PPF)">Paint Protection Film (PPF)</option>
+                  <option value="Paint Correction (Inspect-Correct-Refine)">Paint Correction (3-Stage)</option>
+                  <option value="Ceramic Wax & Instant Gloss">Ceramic Wax &amp; Instant Gloss</option>
+                  <option value="Interior & Exterior Detailing">Interior &amp; Exterior Detailing</option>
+                  <option value="Denting & Painting">Denting &amp; Painting</option>
+                  <option value="Two-Wheeler / Bike Detailing">Two-Wheeler / Bike Detailing</option>
+                  <option value="Essential Wash (₹199 Offer)">Essential Wash (₹199 Offer)</option>
+                  <option value="Signature Wash (₹299 Offer)">Signature Wash (₹299 Offer)</option>
+                  <option value="Elite Wash (₹399 Offer)">Elite Wash (₹399 Offer)</option>
+                  <option value="Pick & Drop Care (₹449 Offer)">Pick &amp; Drop Care (₹449 Offer)</option>
+                  <option value="Used Car Loan Enquiry">Used Car Loan Enquiry</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="mt-4 grid gap-4 sm:grid-cols-2">
+              <div>
+                <label for="preferredDate" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">Preferred Date</label>
+                <input id="preferredDate" type="date"
+                       class="w-full rounded-xl border border-white/15 bg-black px-4 py-3 text-sm text-white focus:border-red-500 focus:outline-none" />
+              </div>
+              <div class="flex items-end">
+                <label class="flex w-full cursor-pointer items-center gap-3 rounded-xl border border-white/15 bg-black px-4 py-3 text-sm text-zinc-200 hover:border-red-500/60">
+                  <input id="pickDropCheck" type="checkbox" class="h-4 w-4 accent-red-600" />
+                  <span>Need Pick &amp; Drop <span class="text-xs text-red-400">(within 5 km, Gonda)</span></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <label for="custNotes" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">Extra Notes (Optional)</label>
+              <textarea id="custNotes" rows="2" placeholder="Any scratches, swirl marks, ceramic quote, or loan query..."
+                        class="w-full rounded-xl border border-white/15 bg-black px-4 py-3 text-sm text-white placeholder-zinc-500 focus:border-red-500 focus:outline-none"></textarea>
+            </div>
+
+            <div class="mt-6 flex flex-wrap gap-3">
+              <button type="submit"
+                      class="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-red-600 px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-red-500 red-glow">
+                <i data-lucide="send" class="h-4 w-4"></i>
+                Send Booking on WhatsApp
+              </button>
+              <button type="button" id="copyMsgBtn"
+                      class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-zinc-900 px-5 py-3.5 text-sm font-semibold text-zinc-200 transition hover:border-red-500 hover:text-white">
+                <i data-lucide="copy" class="h-4 w-4"></i>
+                Copy Details
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-black py-8">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-center sm:flex-row sm:px-6 lg:px-8 sm:text-left">
+      <div>
+        <span class="font-display text-lg font-bold tracking-wider">
+          <span class="text-white">BLACK</span><span class="text-red-600">LINE</span> <span class="text-zinc-400">AUTOMOTIVE</span>
+        </span>
+        <p class="mt-1 text-xs text-zinc-500">Near Sunny Toyota, Porterganj, Lucknow Road, Gonda, U.P. - 271001 • +91 9194230021</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <button type="button" id="openAdminBtn" aria-label="Admin Panel"
+                class="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-400 transition hover:border-red-500 hover:text-white">
+          <i data-lucide="lock" class="h-3.5 w-3.5 text-red-500"></i>
+          Admin
+        </button>
+        <a href="https://wa.me/919194230021" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+           class="rounded-lg border border-white/10 bg-zinc-900 p-2.5 text-zinc-300 transition hover:border-red-500 hover:text-red-500">
+          <i data-lucide="message-circle" class="h-4 w-4"></i>
+        </a>
+        <a href="https://www.instagram.com/theblacklineautomotive/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+           class="rounded-lg border border-white/10 bg-zinc-900 p-2.5 text-zinc-300 transition hover:border-red-500 hover:text-red-500">
+          <i data-lucide="instagram" class="h-4 w-4"></i>
+        </a>
+        <a href="https://maps.app.goo.gl/QPrDVvkoX6K3rKPw9?g_st=ac" target="_blank" rel="noopener noreferrer" aria-label="Google Maps"
+           class="rounded-lg border border-white/10 bg-zinc-900 p-2.5 text-zinc-300 transition hover:border-red-500 hover:text-red-500">
+          <i data-lucide="map-pin" class="h-4 w-4"></i>
+        </a>
+      </div>
+    </div>
+    <!-- Developer Credit -->
+    <div class="mx-auto mt-6 max-w-7xl border-t border-white/10 px-4 pt-5 text-center sm:px-6 lg:px-8">
+      <p class="text-xs text-zinc-500">
+        Designed &amp; Developed by
+        <a href="https://inzmaamportfolioo.site.je/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="font-bold text-white transition hover:text-red-500 underline decoration-red-600/60 underline-offset-4">
+          Inzmaam Ali
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/919194230021?text=Hi%20Blackline%20Automotive%2C%20I%20need%20help%20with%20my%20vehicle." target="_blank" rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-5 right-5 z-40 flex items-center gap-2 rounded-full bg-red-600 px-4 py-3 text-xs font-bold uppercase tracking-wider text-white shadow-2xl transition hover:scale-105 hover:bg-red-500 red-glow">
+    <i data-lucide="message-circle" class="h-5 w-5"></i>
+    <span class="hidden sm:inline">WhatsApp Us</span>
+  </a>
+
+  <!-- Admin Panel Modal -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 backdrop-blur-sm">
+    <div class="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-red-600/50 bg-[#0b0b0f] shadow-2xl red-glow">
+      <div class="sticky top-0 z-10 flex items-center justify-between border-b border-white/10 bg-[#0b0b0f] px-5 py-4">
+        <div class="flex items-center gap-3">
+          <img src="logo.png" alt="Logo" class="h-9 w-9 rounded-full border border-red-600/60 object-cover" />
+          <div>
+            <h3 class="font-display text-xl font-bold uppercase text-white">Blackline <span class="text-red-500">Admin Panel</span></h3>
+            <p class="text-[11px] text-zinc-400">Manage Latest Offer Ticker &amp; Instagram Reel Links</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="adminLogoutBtn" class="hidden rounded-lg border border-white/15 bg-zinc-900 px-3 py-1.5 text-xs font-semibold text-zinc-300 hover:border-red-500 hover:text-white">
+            Logout
+          </button>
+          <button type="button" id="closeAdminBtn" aria-label="Close Admin Panel"
+                  class="rounded-lg border border-white/15 bg-zinc-900 p-2 text-zinc-300 hover:border-red-500 hover:text-white">
+            <i data-lucide="x" class="h-4 w-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Login View -->
+      <div id="adminLoginView" class="p-6">
+        <form id="adminLoginForm" class="mx-auto max-w-sm space-y-4">
+          <div class="text-center">
+            <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-red-600/15 text-red-500">
+              <i data-lucide="shield-check" class="h-6 w-6"></i>
+            </div>
+            <h4 class="font-display text-lg font-bold uppercase text-white">Admin Login</h4>
+            <p class="text-xs text-zinc-400">Enter your credentials to manage live offers</p>
+          </div>
+          <div>
+            <label for="adminUsername" class="mb-1 block text-xs font-bold uppercase tracking-wider text-zinc-300">Username</label>
+            <input id="adminUsername" type="text" required autocomplete="username" placeholder="blackline"
+                   class="w-full rounded-xl border border-white/15 bg-black px-4 py-2.5 text-sm text-white placeholder-zinc-600 focus:border-red-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="adminPassword" class="mb-1 block text-xs font-bold uppercase tracking-wider text-zinc-300">Password</label>
+            <input id="adminPassword" type="password" required autocomplete="current-password" placeholder="Enter password"
+                   class="w-full rounded-xl border border-white/15 bg-black px-4 py-2.5 text-sm text-white placeholder-zinc-600 focus:border-red-500 focus:outline-none" />
+          </div>
+          <p id="adminLoginError" class="hidden rounded-lg border border-red-500/50 bg-red-950/50 px-3 py-2 text-xs font-medium text-red-200">
+            Invalid username or password.
+          </p>
+          <button type="submit" class="w-full rounded-xl bg-red-600 py-3 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-red-500 red-glow">
+            Unlock Admin Panel
+          </button>
+        </form>
+      </div>
+
+      <!-- Dashboard View -->
+      <div id="adminDashboardView" class="hidden p-6">
+        <form id="adminSaveForm" class="space-y-5">
+          <div class="flex items-center justify-between rounded-xl border border-white/10 bg-black/70 p-4">
+            <div>
+              <div class="text-sm font-bold text-white">Show Latest Offer Ticker</div>
+              <div class="text-xs text-zinc-400">Red running bar below header (Right to Left)</div>
+            </div>
+            <label class="relative inline-flex cursor-pointer items-center">
+              <input id="adminOfferEnabled" type="checkbox" class="peer sr-only" checked />
+              <div class="peer h-6 w-11 rounded-full bg-zinc-700 after:absolute after:top-[2px] after:left-[2px] after:h-5 after:w-5 after:rounded-full after:bg-white after:transition-all peer-checked:bg-red-600 peer-checked:after:translate-x-full"></div>
+            </label>
+          </div>
+
+          <div>
+            <label for="adminOfferText" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">
+              Latest Offer Text <span class="font-normal text-zinc-500">(separate multiple offers with • )</span>
+            </label>
+            <textarea id="adminOfferText" rows="3" placeholder="🔥 Offer 1  •  Offer 2  •  Book on WhatsApp"
+                      class="w-full rounded-xl border border-white/15 bg-black px-4 py-3 text-sm text-white placeholder-zinc-600 focus:border-red-500 focus:outline-none"></textarea>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="adminOfferSpeed" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">Scroll Speed</label>
+              <select id="adminOfferSpeed" class="w-full rounded-xl border border-white/15 bg-black px-4 py-2.5 text-sm text-white focus:border-red-500 focus:outline-none">
+                <option value="34">Slow &amp; Smooth</option>
+                <option value="24" selected>Normal</option>
+                <option value="15">Fast</option>
+              </select>
+            </div>
+            <div>
+              <label for="adminCloudUrl" class="mb-1.5 block text-xs font-bold uppercase tracking-wider text-zinc-300">
+                Cloud Sync URL <span class="font-normal text-zinc-500">(Optional Firebase DB)</span>
+              </label>
+              <input id="adminCloudUrl" type="url" placeholder="https://your-db.firebaseio.com"
+                     class="w-full rounded-xl border border-white/15 bg-black px-4 py-2.5 text-xs text-white placeholder-zinc-600 focus:border-red-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <div class="border-t border-white/10 pt-4">
+            <h4 class="font-display text-base font-bold uppercase text-white">Studio Line-Up <span class="text-red-500">Instagram Reel URLs</span></h4>
+            <p class="mb-3 text-xs text-zinc-400">Paste individual reel links for each car (defaults to @theblacklineautomotive reels).</p>
+            <div id="adminReelList" class="grid gap-2.5 sm:grid-cols-2"></div>
+          </div>
+
+          <div id="adminStatusMsg" class="hidden"></div>
+
+          <div class="flex flex-wrap gap-2.5 pt-2">
+            <button type="submit" class="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-red-600 px-5 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-red-500 red-glow">
+              <i data-lucide="save" class="h-4 w-4"></i>
+              Save &amp; Apply Live
+            </button>
+            <button type="button" id="downloadOffersBtn" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-zinc-900 px-4 py-3 text-xs font-bold uppercase tracking-wider text-white transition hover:border-red-500">
+              <i data-lucide="download" class="h-4 w-4 text-red-500"></i>
+              Download offers.json
+            </button>
+            <button type="button" id="resetOffersBtn" class="inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-black px-4 py-3 text-xs font-semibold text-zinc-400 transition hover:border-red-500 hover:text-white">
+              Reset
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="pointer-events-none fixed bottom-20 right-5 z-50 translate-y-4 rounded-xl border border-red-500/60 bg-zinc-950 px-4 py-3 text-sm font-medium text-white opacity-0 shadow-2xl transition-all duration-300"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

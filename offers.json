@@ -1,0 +1,53 @@
+{
+  "enabled": true,
+  "speed": 24,
+  "offersText": "\ud83d\udd25 Latest Offer: Essential Wash @ \u20b9199  \u2022  Signature Wash @ \u20b9299  \u2022  Elite Wash @ \u20b9399 (Best Value)  \u2022  Pick & Drop Care @ \u20b9449 (within 5 km, Gonda City)  \u2022  Graphene, Ceramic & PPF Protection Available  \u2022  WhatsApp: +91 9194230021",
+  "lineup": [
+    {
+      "model": "Maruti Suzuki Invicto",
+      "service": "Full Detailed Premium Foam Wash",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    },
+    {
+      "model": "Toyota Fortuner",
+      "service": "Full Detailed Elite Wash & Cabin Makeover",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    },
+    {
+      "model": "Mahindra Scorpio-N",
+      "service": "Premium Snow Foam Wash & Trim Care",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    },
+    {
+      "model": "Tata Sierra",
+      "service": "Ceramic Coating & Gloss Protection",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    },
+    {
+      "model": "Ford EcoSport",
+      "service": "Ceramic Wax & Deep Shine",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    },
+    {
+      "model": "Hyundai Venue & Creta",
+      "service": "Interior & Exterior Detailing",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    },
+    {
+      "model": "Toyota Hyryder & Innova",
+      "service": "Detailed Foam Wash & Interior Clean",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    },
+    {
+      "model": "Maruti Baleno & Ciaz",
+      "service": "Paint Correction & Rubbing Polish",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    },
+    {
+      "model": "TVS Raider & Royal Enfield",
+      "service": "2-Wheeler Foam Wash & Polish",
+      "reelUrl": "https://www.instagram.com/theblacklineautomotive/reels/"
+    }
+  ],
+  "updatedAt": 1766060000000
+}
